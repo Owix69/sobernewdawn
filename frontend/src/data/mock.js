@@ -60,27 +60,27 @@ export const services = [
   },
   {
     id: 2,
+    title: "Veterans Support",
+    description: "Specialized programs and understanding for veterans transitioning to civilian life. We honor your service.",
+    icon: "shield"
+  },
+  {
+    id: 3,
     title: "Structured Living",
     description: "Safe, comfortable housing with clear expectations and supportive community atmosphere",
     icon: "home"
   },
   {
-    id: 3,
+    id: 4,
     title: "Recovery Programs",
     description: "Access to 12-step meetings, group therapy, and individualized recovery planning",
     icon: "users"
   },
   {
-    id: 4,
+    id: 5,
     title: "Life Skills Training",
     description: "Job readiness, financial literacy, and daily living skills to support independence",
     icon: "briefcase"
-  },
-  {
-    id: 5,
-    title: "Peer Support",
-    description: "Community of individuals committed to sobriety and mutual encouragement",
-    icon: "handshake"
   },
   {
     id: 6,
