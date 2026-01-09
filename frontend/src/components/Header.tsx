@@ -2,8 +2,8 @@ import React, { useState } from 'react';
 import { Phone, Mail, MapPin, Menu, X } from 'lucide-react';
 import { siteInfo } from '../data/mock';
 
-const Header = () => {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+const Header: React.FC = () => {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
 
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
