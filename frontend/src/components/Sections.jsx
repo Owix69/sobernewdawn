@@ -15,6 +15,38 @@ const About = () => {
   return (
     <section id="about" className="section" style={{ background: 'var(--bg-page)' }}>
       <div className="container">
+        {/* Image Gallery Row */}
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+          gap: '1rem',
+          marginBottom: '4rem',
+          borderRadius: '1rem',
+          overflow: 'hidden'
+        }}>
+          <div style={{
+            height: '250px',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1708461859488-2a0c081ff826?w=800&q=80)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            borderRadius: '0.75rem'
+          }}></div>
+          <div style={{
+            height: '250px',
+            backgroundImage: 'url(https://images.pexels.com/photos/5998446/pexels-photo-5998446.jpeg?w=800&q=80)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            borderRadius: '0.75rem'
+          }}></div>
+          <div style={{
+            height: '250px',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1655337690436-98778f38d613?w=800&q=80)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            borderRadius: '0.75rem'
+          }}></div>
+        </div>
+
         {/* Mission & Vision */}
         <div style={{
           maxWidth: '900px',
