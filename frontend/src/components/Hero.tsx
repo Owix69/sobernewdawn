@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight, Shield } from 'lucide-react';
 
-const Hero = () => {
+const Hero: React.FC = () => {
   const scrollToContact = () => {
     const element = document.getElementById('contact');
     if (element) {
