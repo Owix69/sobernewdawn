@@ -121,7 +121,7 @@ const Footer: React.FC = () => {
         </div>
       </div>
 
-      <style jsx="true">{`
+      <style>{`
         .footer-link {
           background: none;
           border: none;
