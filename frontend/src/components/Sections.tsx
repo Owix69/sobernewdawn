@@ -96,7 +96,7 @@ const About: React.FC = () => {
   );
 };
 
-const Services = () => {
+const Services: React.FC = () => {
   return (
     <section id="services" className="section" style={{ background: 'var(--bg-section)' }}>
       <div className="container">
