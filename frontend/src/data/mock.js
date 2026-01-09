@@ -108,21 +108,26 @@ export const faqs = [
   },
   {
     id: 2,
+    question: "Do you offer support for veterans?",
+    answer: "Absolutely! We proudly support veterans and understand the unique challenges faced during the transition to civilian life. Our team is experienced in working with veterans and can connect you with VA benefits and specialized resources for those who have served."
+  },
+  {
+    id: 3,
     question: "How long can residents stay?",
     answer: "Length of stay varies based on individual needs and progress. Many residents stay 3-6 months, though some may benefit from longer-term support. We work with each resident to determine the appropriate timeline."
   },
   {
-    id: 3,
-    question: "What makes New Dawn Pathway different?",
+    id: 4,
+    question: "What makes New Dawn Pathways different?",
     answer: "Our healthcare-focused approach sets us apart. With experienced nursing staff providing 24/7 oversight, we offer medical expertise that many sober living facilities don't provide, ensuring comprehensive care for our residents."
   },
   {
-    id: 4,
+    id: 5,
     question: "What are the admission requirements?",
     answer: "Residents must be committed to sobriety, willing to comply with house rules, participate in recovery programs, and pass an initial drug screening. Most residents come from treatment programs or are actively working a recovery program."
   },
   {
-    id: 5,
+    id: 6,
     question: "Is employment required?",
     answer: "Residents are expected to be actively seeking employment, attending school, or participating in vocational training. We support residents in developing work skills and finding meaningful employment as part of their recovery journey."
   }
