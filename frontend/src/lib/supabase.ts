@@ -1,4 +1,4 @@
-import { createClient } from '@supabase/supabase-js';
+import { createClient, SupabaseClient } from '@supabase/supabase-js';
 import { Database } from '../types';
 
 // Get Supabase URL and anon key from environment variables
@@ -17,6 +17,6 @@ export const isSupabaseConfigured = (): boolean => {
 };
 
 // Create Supabase client only if properly configured
-export const supabase = isSupabaseConfigured() 
+export const supabase: SupabaseClient<Database> | null = isSupabaseConfigured() 
   ? createClient<Database>(supabaseUrl, supabaseAnonKey)
   : null;
