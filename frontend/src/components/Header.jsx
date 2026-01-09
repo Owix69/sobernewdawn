@@ -44,7 +44,7 @@ const Header = () => {
             fontWeight: '600',
             color: 'var(--text-primary)'
           }}>
-            {siteInfo.name}
+            New Dawn Pathways
           </span>
         </div>
 
