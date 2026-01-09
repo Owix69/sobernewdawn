@@ -26,21 +26,21 @@ const About = () => {
         }}>
           <div style={{
             height: '250px',
-            backgroundImage: 'url(https://images.unsplash.com/photo-1708461859488-2a0c081ff826?w=800&q=80)',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1630835016331-1a9b60581820?w=800&q=80)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             borderRadius: '0.75rem'
           }}></div>
           <div style={{
             height: '250px',
-            backgroundImage: 'url(https://images.pexels.com/photos/5998446/pexels-photo-5998446.jpeg?w=800&q=80)',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=800&q=80)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             borderRadius: '0.75rem'
           }}></div>
           <div style={{
             height: '250px',
-            backgroundImage: 'url(https://images.unsplash.com/photo-1655337690436-98778f38d613?w=800&q=80)',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=800&q=80)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             borderRadius: '0.75rem'
