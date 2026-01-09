@@ -1,5 +1,5 @@
 import React from 'react';
-import { HeartPulse, Home, Users, Briefcase, Handshake, ClipboardList } from 'lucide-react';
+import { HeartPulse, Home, Users, Briefcase, Shield, ClipboardList } from 'lucide-react';
 import { services, missionStatement, visionStatement, teamMembers } from '../data/mock';
 
 const iconMap = {
@@ -7,7 +7,7 @@ const iconMap = {
   'home': Home,
   'users': Users,
   'briefcase': Briefcase,
-  'handshake': Handshake,
+  'shield': Shield,
   'clipboard-list': ClipboardList
 };
 
