@@ -36,7 +36,7 @@ const Contact: React.FC = () => {
             phone: formData.phone || undefined,
             message: formData.message,
             status: 'new' as const
-          })
+          } as any)
           .select();
 
         if (error) {
