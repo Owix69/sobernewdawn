@@ -1,7 +1,7 @@
 import React from 'react';
 import { Heart, Users, Home } from 'lucide-react';
 
-const Community = () => {
+const Community: React.FC = () => {
   return (
     <section className="section" style={{ 
       background: 'var(--bg-page)',
