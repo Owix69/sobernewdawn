@@ -155,7 +155,7 @@ const Services: React.FC = () => {
   );
 };
 
-const Team = () => {
+const Team: React.FC = () => {
   return (
     <section id="team" className="section" style={{ background: 'var(--bg-page)' }}>
       <div className="container">
