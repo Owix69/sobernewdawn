@@ -28,10 +28,10 @@ const Hero = () => {
         left: 0,
         right: 0,
         bottom: 0,
-        backgroundImage: 'url(https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=1920&q=80)',
+        backgroundImage: 'url(https://images.unsplash.com/photo-1628624747186-a941c476b7ef?w=1920&q=80)',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
-        opacity: 0.15,
+        opacity: 0.12,
         zIndex: 0
       }}></div>
       
