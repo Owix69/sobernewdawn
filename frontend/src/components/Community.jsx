@@ -23,10 +23,10 @@ const Community = () => {
             left: 0,
             right: 0,
             bottom: 0,
-            backgroundImage: 'url(https://images.pexels.com/photos/5217831/pexels-photo-5217831.jpeg?w=1600&q=80)',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1600&q=80)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
-            filter: 'brightness(0.7)'
+            filter: 'brightness(0.6)'
           }}></div>
           
           <div style={{
