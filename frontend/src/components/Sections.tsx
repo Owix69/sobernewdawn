@@ -11,7 +11,7 @@ const iconMap: Record<string, React.ComponentType<any>> = {
   'clipboard-list': ClipboardList
 };
 
-const About = () => {
+const About: React.FC = () => {
   return (
     <section id="about" className="section" style={{ background: 'var(--bg-page)' }}>
       <div className="container">
