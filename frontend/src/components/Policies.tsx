@@ -60,8 +60,8 @@ const Policies: React.FC = () => {
   );
 };
 
-const FAQ = () => {
-  const [openIndex, setOpenIndex] = useState(null);
+const FAQ: React.FC = () => {
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const toggleFAQ = (index) => {
     setOpenIndex(openIndex === index ? null : index);
