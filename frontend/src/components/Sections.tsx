@@ -2,7 +2,7 @@ import React from 'react';
 import { HeartPulse, Home, Users, Briefcase, Shield, ClipboardList } from 'lucide-react';
 import { services, missionStatement, visionStatement, teamMembers } from '../data/mock';
 
-const iconMap = {
+const iconMap: Record<string, React.ComponentType<any>> = {
   'heart-pulse': HeartPulse,
   'home': Home,
   'users': Users,
