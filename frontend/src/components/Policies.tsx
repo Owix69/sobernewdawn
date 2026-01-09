@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { policyStatement, faqs } from '../data/mock';
 
-const Policies = () => {
+const Policies: React.FC = () => {
   return (
     <section id="policies" className="section" style={{ background: 'var(--bg-section)' }}>
       <div className="container">
