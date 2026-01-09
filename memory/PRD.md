@@ -1,19 +1,28 @@
-# New Dawn Pathway - Sober Living Website
+# New Dawn Pathways - Sober Living Website
 **Product Requirements Document**
 
 ## Original Problem Statement
-Build a website for New Dawn Pathway sober living facility with mission statement, vision statement, policy statement, and highlighting healthcare team with 35+ years combined nursing experience in addiction recovery.
+Build a website for New Dawn Pathways sober living facility with mission statement, vision statement, policy statement, and highlighting healthcare team with 35+ years combined nursing experience in addiction recovery. Emphasize support for veterans.
+
+## Actual Business Details
+- **Name**: New Dawn Pathways (Founded 2025)
+- **Address**: 5635 E. Nebraska Way, Denver, CO 80224
+- **Phone**: 720-978-8077
+- **Email**: info@newdawnpathways.com
+- **Special Focus**: Veterans support and healthcare-managed recovery
 
 ## User Personas
 1. **Potential Residents**: Individuals seeking structured sober living environment
-2. **Family Members**: Concerned relatives researching quality care options
-3. **Referral Sources**: Healthcare providers, treatment centers seeking placement options
-4. **Community Partners**: Organizations interested in collaboration
+2. **Veterans**: Military service members transitioning to civilian life and seeking recovery support
+3. **Family Members**: Concerned relatives researching quality care options
+4. **Referral Sources**: Healthcare providers, treatment centers seeking placement options
+5. **Community Partners**: Organizations interested in collaboration
 
 ## Core Requirements (Static)
 - Professional, warm, and trustworthy design
 - Clear communication of mission, vision, and policies
 - Healthcare expertise prominently featured
+- Veterans support highlighted throughout
 - Easy-to-use contact system
 - Mobile responsive design
 - Accessibility compliant
@@ -21,26 +30,35 @@ Build a website for New Dawn Pathway sober living facility with mission statemen
 ## What's Been Implemented (December 9, 2025)
 
 ### Frontend (Complete with Mock Data)
-- ✅ Header with smooth navigation and mobile menu
-- ✅ Hero section with warm gradient, trust indicators (35+ years, 24/7 care, 100% commitment)
+- ✅ Header with correct business name "New Dawn Pathways" and smooth navigation
+- ✅ Hero section with:
+  - Warm gradient background
+  - Trust indicators (35+ years, 24/7 care, 100% commitment)
+  - **Veterans support banner with shield icon**
 - ✅ About section with Mission & Vision statements in accent cards
-- ✅ Services section with 6 comprehensive offerings (Healthcare, Housing, Programs, Life Skills, Peer Support, Case Management)
+- ✅ Services section with 6 offerings including **Veterans Support as featured service**
 - ✅ Team section highlighting professional nursing staff
-- ✅ Policies section with 6 key policies clearly displayed
-- ✅ FAQ section with 5 accordion-style questions
-- ✅ Contact section with form and contact information cards
+- ✅ Policies section with 6 key policies
+- ✅ FAQ section with 6 questions including **veterans-specific FAQ**
+- ✅ Contact section with **updated real address (5635 E. Nebraska Way) and phone (720-978-8077)**
 - ✅ Footer with quick links and contact details
-- ✅ Warm-AI design system implementation (cream backgrounds, pill buttons, SF Mono accents)
+- ✅ Warm-AI design system (cream backgrounds, pill buttons, SF Mono accents)
 - ✅ Fully responsive (desktop, tablet, mobile)
 - ✅ Interactive contact form with mock submission
 - ✅ Smooth scroll navigation
 - ✅ Toast notifications using Sonner
 
+### Veterans Integration Features
+- Prominent "Proudly Supporting Our Veterans" banner in hero section
+- Veterans Support service card with Shield icon
+- Dedicated FAQ question about veteran support
+- Messaging throughout emphasizing understanding of military transition
+
 ### Design System Applied
-- Color palette: Warm cream (#FFF9F2), white cards, accent colors for sections
+- Color palette: Warm cream (#FFF9F2), white cards, accent colors (blue, green, orange, grey)
 - Typography: Inter for body, SF Mono for buttons/accents
 - Buttons: Pill-shaped (2rem border-radius) primary CTAs in black
-- Icons: Lucide-react (no emoji icons)
+- Icons: Lucide-react Shield icon for veterans, no emoji icons
 - Spacing: AI-optimized spacing system
 - Animations: Hover effects, smooth scrolling, accordion transitions
 
