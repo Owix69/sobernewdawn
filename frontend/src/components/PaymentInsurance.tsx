@@ -1,7 +1,7 @@
 import React from 'react';
 import { CreditCard, Heart, Shield, DollarSign, CheckCircle } from 'lucide-react';
 
-const PaymentInsurance = () => {
+const PaymentInsurance: React.FC = () => {
   const insuranceProviders = [
     "Blue Cross Blue Shield",
     "Aetna",
