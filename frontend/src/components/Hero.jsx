@@ -122,6 +122,29 @@ const Hero = () => {
             </div>
           </div>
         </div>
+
+        {/* Veterans Section */}
+        <div style={{
+          marginTop: '2rem',
+          padding: '1.5rem',
+          background: 'var(--accent-blue-200)',
+          borderRadius: '1rem',
+          border: '2px solid rgba(0, 0, 0, 0.1)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          gap: '1rem'
+        }}>
+          <Shield size={32} color="var(--text-primary)" strokeWidth={2} />
+          <div style={{ textAlign: 'left' }}>
+            <div style={{ fontWeight: '600', fontSize: '1.125rem', marginBottom: '0.25rem' }}>
+              Proudly Supporting Our Veterans
+            </div>
+            <div style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>
+              We honor those who served and provide specialized support for veterans in recovery
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
