@@ -18,9 +18,24 @@ const Hero = () => {
       justifyContent: 'center',
       textAlign: 'center',
       padding: '8rem 1.2rem 5rem',
-      position: 'relative'
+      position: 'relative',
+      overflow: 'hidden'
     }}>
-      <div className="container" style={{ maxWidth: '900px', margin: '0 auto' }}>
+      {/* Background Image Overlay */}
+      <div style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        backgroundImage: 'url(https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=1920&q=80)',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        opacity: 0.15,
+        zIndex: 0
+      }}></div>
+      
+      <div className="container" style={{ maxWidth: '900px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
         {/* Announcement Badge */}
         <div style={{
           display: 'inline-flex',
