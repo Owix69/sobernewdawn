@@ -6,6 +6,7 @@ import Hero from './components/Hero';
 import { About, Services, Team } from './components/Sections';
 import Community from './components/Community';
 import { Policies, FAQ } from './components/Policies';
+import PaymentInsurance from './components/PaymentInsurance';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
@@ -20,6 +21,7 @@ function App() {
         <Team />
         <Community />
         <Policies />
+        <PaymentInsurance />
         <FAQ />
         <Contact />
       </main>
