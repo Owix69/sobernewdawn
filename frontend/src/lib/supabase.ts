@@ -5,10 +5,18 @@ import { Database } from '../types';
 const supabaseUrl = process.env.REACT_APP_SUPABASE_URL || '';
 const supabaseAnonKey = process.env.REACT_APP_SUPABASE_ANON_KEY || '';
 
-// Create Supabase client
-export const supabase = createClient<Database>(supabaseUrl, supabaseAnonKey);
-
 // Helper function to check if Supabase is configured
 export const isSupabaseConfigured = (): boolean => {
-  return Boolean(supabaseUrl && supabaseAnonKey);
+  return Boolean(
+    supabaseUrl && 
+    supabaseAnonKey && 
+    supabaseUrl !== 'your_supabase_url_here' &&
+    supabaseAnonKey !== 'your_supabase_anon_key_here' &&
+    supabaseUrl.startsWith('http')
+  );
 };
+
+// Create Supabase client only if properly configured
+export const supabase = isSupabaseConfigured() 
+  ? createClient<Database>(supabaseUrl, supabaseAnonKey)
+  : null;
