@@ -30,15 +30,13 @@ const Contact: React.FC = () => {
         // Submit to Supabase
         const { data, error } = await supabase
           .from('contact_submissions')
-          .insert([
-            {
-              name: formData.name,
-              email: formData.email,
-              phone: formData.phone || null,
-              message: formData.message,
-              status: 'new'
-            }
-          ])
+          .insert({
+            name: formData.name,
+            email: formData.email,
+            phone: formData.phone || undefined,
+            message: formData.message,
+            status: 'new' as const
+          })
           .select();
 
         if (error) {
