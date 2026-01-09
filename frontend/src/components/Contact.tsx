@@ -26,7 +26,7 @@ const Contact: React.FC = () => {
     setIsSubmitting(true);
 
     try {
-      if (isSupabaseConfigured()) {
+      if (isSupabaseConfigured() && supabase) {
         // Submit to Supabase
         const { data, error } = await supabase
           .from('contact_submissions')
@@ -48,9 +48,9 @@ const Contact: React.FC = () => {
         toast.success("Thank you for reaching out. We'll contact you within 24 hours.");
         setFormData({ name: '', email: '', phone: '', message: '' });
       } else {
-        // Fallback to mock for development
+        // Fallback to mock for development (when Supabase not configured)
         console.log("Supabase not configured, using mock submission:", formData);
-        toast.success("Thank you for reaching out. We'll contact you within 24 hours.");
+        toast.info("Development mode: Form submitted successfully! (Configure Supabase for production)");
         setFormData({ name: '', email: '', phone: '', message: '' });
       }
     } catch (error) {
