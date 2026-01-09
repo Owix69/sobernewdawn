@@ -182,6 +182,93 @@ const Team = () => {
           </p>
         </div>
 
+        {/* Team Images Grid */}
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gap: '1.5rem',
+          marginBottom: '3rem'
+        }}>
+          <div style={{
+            height: '300px',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1765222385397-6c2ea556086f?w=800&q=80)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            borderRadius: '0.75rem',
+            position: 'relative',
+            overflow: 'hidden'
+          }}>
+            <div style={{
+              position: 'absolute',
+              bottom: 0,
+              left: 0,
+              right: 0,
+              padding: '1.5rem',
+              background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)',
+              color: 'white'
+            }}>
+              <div style={{ fontWeight: '600', fontSize: '1.125rem' }}>
+                Compassionate Care
+              </div>
+              <div style={{ fontSize: '0.875rem', opacity: 0.9 }}>
+                Professional nursing support
+              </div>
+            </div>
+          </div>
+          <div style={{
+            height: '300px',
+            backgroundImage: 'url(https://images.pexels.com/photos/19357674/pexels-photo-19357674.jpeg?w=800&q=80)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            borderRadius: '0.75rem',
+            position: 'relative',
+            overflow: 'hidden'
+          }}>
+            <div style={{
+              position: 'absolute',
+              bottom: 0,
+              left: 0,
+              right: 0,
+              padding: '1.5rem',
+              background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)',
+              color: 'white'
+            }}>
+              <div style={{ fontWeight: '600', fontSize: '1.125rem' }}>
+                Medical Excellence
+              </div>
+              <div style={{ fontSize: '0.875rem', opacity: 0.9 }}>
+                24/7 healthcare oversight
+              </div>
+            </div>
+          </div>
+          <div style={{
+            height: '300px',
+            backgroundImage: 'url(https://images.pexels.com/photos/3845115/pexels-photo-3845115.jpeg?w=800&q=80)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            borderRadius: '0.75rem',
+            position: 'relative',
+            overflow: 'hidden'
+          }}>
+            <div style={{
+              position: 'absolute',
+              bottom: 0,
+              left: 0,
+              right: 0,
+              padding: '1.5rem',
+              background: 'linear-gradient(to top, rgba(0,0,0,0.8), transparent)',
+              color: 'white'
+            }}>
+              <div style={{ fontWeight: '600', fontSize: '1.125rem' }}>
+                Dedicated Support
+              </div>
+              <div style={{ fontSize: '0.875rem', opacity: 0.9 }}>
+                Individual attention and care
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           {teamMembers.map((member) => (
             <div key={member.id} className="card" style={{
