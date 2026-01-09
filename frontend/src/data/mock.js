@@ -1,11 +1,13 @@
 // Mock data for New Dawn Pathway Sober Living
 
 export const siteInfo = {
-  name: "New Dawn Pathway",
+  name: "New Dawn Pathways",
   tagline: "A New Beginning, A Brighter Tomorrow",
-  phone: "(555) 123-4567",
-  email: "info@newdawnpathway.com",
-  address: "123 Recovery Lane, Healing City, HC 12345"
+  phone: "720-978-8077",
+  email: "info@newdawnpathways.com",
+  address: "5635 E. Nebraska Way, Denver, CO 80224",
+  veteranFriendly: true,
+  founded: "2025"
 };
 
 export const missionStatement = {
