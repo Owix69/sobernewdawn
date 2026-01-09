@@ -191,7 +191,7 @@ const Team = () => {
         }}>
           <div style={{
             height: '300px',
-            backgroundImage: 'url(https://images.unsplash.com/photo-1765222385397-6c2ea556086f?w=800&q=80)',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1696774275274-4d314a960e07?w=800&q=80)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             borderRadius: '0.75rem',
@@ -208,16 +208,16 @@ const Team = () => {
               color: 'white'
             }}>
               <div style={{ fontWeight: '600', fontSize: '1.125rem' }}>
-                Compassionate Care
+                Comfortable Living
               </div>
               <div style={{ fontSize: '0.875rem', opacity: 0.9 }}>
-                Professional nursing support
+                Clean, peaceful bedrooms
               </div>
             </div>
           </div>
           <div style={{
             height: '300px',
-            backgroundImage: 'url(https://images.pexels.com/photos/19357674/pexels-photo-19357674.jpeg?w=800&q=80)',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=800&q=80)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             borderRadius: '0.75rem',
@@ -234,16 +234,16 @@ const Team = () => {
               color: 'white'
             }}>
               <div style={{ fontWeight: '600', fontSize: '1.125rem' }}>
-                Medical Excellence
+                Community Spaces
               </div>
               <div style={{ fontSize: '0.875rem', opacity: 0.9 }}>
-                24/7 healthcare oversight
+                Welcoming common areas
               </div>
             </div>
           </div>
           <div style={{
             height: '300px',
-            backgroundImage: 'url(https://images.pexels.com/photos/3845115/pexels-photo-3845115.jpeg?w=800&q=80)',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1578496781307-30c2b531c05a?w=800&q=80)',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             borderRadius: '0.75rem',
@@ -260,10 +260,10 @@ const Team = () => {
               color: 'white'
             }}>
               <div style={{ fontWeight: '600', fontSize: '1.125rem' }}>
-                Dedicated Support
+                Supportive Environment
               </div>
               <div style={{ fontSize: '0.875rem', opacity: 0.9 }}>
-                Individual attention and care
+                Family-like atmosphere
               </div>
             </div>
           </div>
