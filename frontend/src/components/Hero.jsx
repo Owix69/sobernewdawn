@@ -59,7 +59,7 @@ const Hero = () => {
           margin: '0 auto 2.5rem',
           color: 'var(--text-secondary)'
         }}>
-          New Dawn Pathway provides a safe, structured, and supportive sober living environment guided by experienced healthcare professionals committed to your recovery journey.
+          New Dawn Pathways provides a safe, structured, and supportive sober living environment guided by experienced healthcare professionals committed to your recovery journey.
         </p>
 
         {/* CTA Buttons */}
