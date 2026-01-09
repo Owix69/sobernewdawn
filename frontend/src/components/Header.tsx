@@ -86,7 +86,7 @@ const Header: React.FC = () => {
         </div>
       )}
 
-      <style jsx="true">{`
+      <style>{`
         .header-nav {
           position: fixed;
           top: 0;
